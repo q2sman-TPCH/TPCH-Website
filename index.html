@@ -127,6 +127,32 @@
     .foot-grid{grid-template-columns:1fr}
     blockquote{font-size:19px}
   }
+
+  /* ---- News & Updates ---- */
+  .news-sec .news-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+  .news-sec h2{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:600;color:#2C1810;margin:0;line-height:1.2}
+  .news-all{font-size:14px;color:#C4420A;text-decoration:none;font-weight:500;padding:8px 0}
+  .news-all:hover{text-decoration:underline}
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .news-list{grid-template-columns:repeat(2,1fr);max-width:960px}
+  .news-card{background:#F5F0E8;border:1px solid #D4B896;border-top:3px solid #C4420A;border-radius:0 0 8px 8px;overflow:hidden;display:flex;flex-direction:column}
+  .news-photo{width:100%;height:190px;object-fit:cover;display:block}
+  .news-body{padding:18px}
+  .news-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;font-size:12px;color:#5C3D2E}
+  .news-tag{background:#C4420A;color:#F5F0E8;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:500;letter-spacing:0.02em}
+  .news-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:#2C1810;margin:0 0 8px;line-height:1.25}
+  .news-card p{font-size:14px;color:#5C3D2E;line-height:1.7;margin:0;max-width:none}
+  .news-empty{font-size:14px;color:#5C3D2E;grid-column:1/-1}
+  .page-head{background:#2C1810;padding:56px 32px 48px}
+  .page-head .sec-lbl{color:#E8723A}
+  .page-head h1{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:600;color:#F5F0E8;margin:0 0 10px;line-height:1.15}
+  .page-head p{font-size:15px;color:rgba(245,240,232,0.7);line-height:1.75;max-width:580px}
+  @media (max-width:768px){
+    .news-grid,.news-list{grid-template-columns:1fr}
+    .news-sec h2{font-size:28px}
+    .page-head{padding:40px 20px 36px}
+    .page-head h1{font-size:32px}
+  }
 </style>
 </head>
 <body>
@@ -145,6 +171,7 @@
     <a href="about.html">About Us</a>
     <a href="festival.html">Festival</a>
     <a href="gallery.html">Gallery</a>
+    <a href="news.html">News</a>
     <a href="celebrations.html">Celebrations</a>
     <a href="emagazine.html">eMagazine</a>
     <a href="support.html">Support Us</a>
@@ -172,15 +199,25 @@
 
 
 <div class="sec">
-  <div class="two-col">
-    <div>
+  <div>
       <div class="sec-lbl">Who we are</div>
       <h2>A community rooted in heritage, growing in Aotearoa</h2>
       <p>Tauranga Probasi Cultural Heritage Incorporated (TPCH) is a community association dedicated to preserving and celebrating Bengali and Eastern Indian cultural heritage in the Tauranga region.</p>
       <p style="margin-top:12px">We are immigrants and New Zealanders — people who carry two homes in their hearts. Our work centres on language, music, dance, and the arts, ensuring the next generation stays connected to the culture their families brought with them.</p>
       <a href="about.html"><button class="btn-terra" onclick="window.location.href='about.html'">Read our story</button></a>
+  </div>
+</div>
+
+<div class="sec-alt news-sec" id="latest-news">
+  <div class="news-head">
+    <div>
+      <div class="sec-lbl">News &amp; updates</div>
+      <h2>Latest from our community</h2>
     </div>
-    <div class="img-ph">[ Photo coming soon ]</div>
+    <a class="news-all" href="news.html">See all news &rarr;</a>
+  </div>
+  <div class="news-grid" data-news="3">
+    <p class="news-empty">Loading updates&hellip;</p>
   </div>
 </div>
 
@@ -256,6 +293,7 @@
         <li><a href="festival.html">Probasi Cultural Festival</a></li>
         <li><a href="celebrations.html">Celebrations</a></li>
         <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="news.html">News &amp; Updates</a></li>
         <li><a href="emagazine.html">eMagazine</a></li>
         <li><a href="support.html">Support Us</a></li>
         <li><a href="membership.html">Membership</a></li>
@@ -283,5 +321,6 @@
   </div>
 </footer>
 
+<script src="news.js" defer></script>
 </body>
 </html>
